@@ -1,0 +1,10 @@
+﻿date,jurisdiction,regulation,description,affected_segment,severity
+2023-06-23,US,export_control,半導体製造装置の対中輸出規制の追加品目を公表,semiconductor_eq,high
+2023-08-01,CN,AFSL,反外国制裁法にもとづく対抗措置リストを更新,semiconductor_eq,medium
+2023-10-17,US,export_control,先端半導体の規制範囲を拡大,semiconductor_eq,high
+2024-01-15,US,UFLPA,強制労働防止法の対象事業体リストを拡大,automotive_parts,medium
+2024-04-09,CN,DSL,データセキュリティ法の越境移転ガイドラインを施行,industrial_robots,medium
+2024-09-05,JP,FEFTA,外為法にもとづく輸出管理品目を追加,semiconductor_eq,medium
+2025-02-20,EU,MDR,医療機器規則の移行期限を再延長,medical_precision,low
+2025-07-11,US,export_control,製造装置の保守・部品供給も規制対象に,semiconductor_eq,high
+2026-01-30,CN,AFSL,対抗措置の適用範囲を拡大,semiconductor_eq,high

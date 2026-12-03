@@ -1,0 +1,14 @@
+﻿segment,risk_category,PD,LGD,EAD,confidence_level
+industrial_robots,supply_chain,0.025,0.45,14239234,0.95
+industrial_robots,cyber,0.015,0.6,7119617,0.95
+industrial_robots,quality_recall,0.008,0.5,5933014,0.95
+semiconductor_eq,geopolitical_us_china,0.06,0.55,7185133,0.95
+semiconductor_eq,export_control,0.035,0.65,4939779,0.95
+semiconductor_eq,cyber,0.02,0.6,3592566,0.95
+semiconductor_eq,supply_chain,0.018,0.4,2694425,0.95
+medical_precision,regulatory_pmda,0.01,0.35,14833333,0.95
+medical_precision,product_liability,0.004,0.55,9270833,0.95
+medical_precision,cyber,0.006,0.5,5562500,0.95
+automotive_parts,demand_shock,0.04,0.4,6077922,0.95
+automotive_parts,supply_chain,0.03,0.35,4051948,0.95
+automotive_parts,quality_recall,0.012,0.5,2701299,0.95

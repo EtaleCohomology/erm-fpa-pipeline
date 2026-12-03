@@ -1,0 +1,5 @@
+﻿segment,growth,level_vol,annual_vol,event_prob,event_severity,event_label
+industrial_robots,0.03,0.212,0.05,0.03,0.2,サプライチェーンの寸断
+semiconductor_eq,0.04,0.527,0.1,0.1,0.5,米中の輸出規制の強化
+medical_precision,0.03,0.142,0.04,0.01,0.3,医療機器の規制の変更
+automotive_parts,0.01,0.442,0.08,0.06,0.3,自動車の需要の急減
