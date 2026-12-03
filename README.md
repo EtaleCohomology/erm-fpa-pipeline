@@ -10,7 +10,7 @@ Qiita の連載記事で用いたコードと、記事の数値を再現する�
 |---|---|
 | 第1回 | [「90日遅れる経営」を、React × Claude Code + MCPで作り直す ── ERM × FP&A統合パイプライン](https://qiita.com/etale_cohomology/items/0c1941695c9cd7283248) |
 | 第2回 | [Palantir のオントロジーに学ぶ、リスクと財務の統合（ERM × FP&A）](https://qiita.com/etale_cohomology/items/4a26355bf0d17daac7f1) |
-| 第3回 | [ERM と FP&A の基幹業務システムを、独自の Python 実装でつなぐ]（https://qiita.com/etale_cohomology/items/d37a502de34814c4a467） |
+| 第3回 | [ERM と FP&A の基幹業務システムを、独自の Python 実装でつなぐ](https://qiita.com/etale_cohomology/items/d37a502de34814c4a467) |
 
 ## 動かし方
 
